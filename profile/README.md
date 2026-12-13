@@ -3,7 +3,7 @@
 # Aquarium SMP
 
 ## Sobre el servidor
-- https://www.aquariumsmp.com
+- [https://www.aquariumsmp.com](https://aquariumsmp.com/es/)
 - Version actual: Minecraft 1.20.1
 - Tipo de servidor: Premium
 
