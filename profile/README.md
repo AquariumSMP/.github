@@ -3,8 +3,8 @@
 # Aquarium SMP
 
 ## Sobre el servidor
-
-- Version actual: Minecraft 1.19.4
+- https://www.aquariumsmp.com
+- Version actual: Minecraft 1.20.1
 - Tipo de servidor: Premium
 
 ## Nuestra vision
